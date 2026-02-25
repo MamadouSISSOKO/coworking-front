@@ -1,0 +1,18 @@
+{
+  "name": "examen-sissoko-mamadou",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node coworking-front/server.js",
+    "dev": "nodemon coworking-front/server.js",
+    "frontend": "cd coworking-front && npm run serve"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.3.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
